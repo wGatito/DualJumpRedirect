@@ -1,0 +1,25 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "wgatitogd.dual-jump-redirect",
+    "name": "Dual Jump Redirect",
+    "version": "v1.0.1",
+    "developer": "wGatitoGD",
+    "description": "Use both players' jump inputs to control Player 1 outside dual mode in 2-player levels. Each player automatically regains independent controls when dual mode begins.",
+    "settings": {
+        "enabled": {
+            "name": "Enabled",
+            "description": "Enable or disable jump input redirection.",
+            "type": "bool",
+            "default": true
+        }
+    },
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    }
+}
